@@ -1,5 +1,5 @@
 🪖 YOLOv8 Helmet Detection System
-基于 YOLOv8 的非机动车头盔佩戴智能检测系统
+基于 YOLOv8 的非机动车头盔佩戴智能检测系统 | 学术 / 竞赛 / 毕设通用
 
 📖 项目简介
 本项目基于 YOLOv8 目标检测算法，实现对非机动车骑行人员头盔佩戴状态的自动化、实时化、高精度检测。系统可完成图片 / 视频 / 摄像头流检测，并支持目标跟踪、违规统计与可视化 GUI 交互，适用于智慧交通、道路安全监管、交通执法辅助等场景。
@@ -28,7 +28,6 @@ GUI：Tkinter + 图像实时显示
 算法：YOLOv8 (Anchor-free)
 跟踪：ByteTrack (persist=True)
 工具链：Ultralytics + OpenCV + cvzone
-
 🧪 实验指标
 表格
 指标	数值
@@ -55,8 +54,7 @@ Helmet_Detection/
 1. 克隆项目
 bash
 运行
-git clone https://github.com/yourname/Helmet_Detection.git
-cd Helmet_Detection
+git clone https://github.com/corner123/AI-Helmet_Detection.git
 2. 安装依赖
 bash
 运行
@@ -70,7 +68,6 @@ bash
 运行
 # 图片检测
 python helmet_detection_image.py
-
 # 视频检测
 python helmet_detection_video.py
 
@@ -78,6 +75,7 @@ python helmet_detection_video.py
 图片检测：自动标注佩戴 / 未佩戴、置信度、边界框
 视频检测：实时跟踪、连续 ID、违规计数
 GUI 界面：操作简单、支持播放 / 暂停 / 统计
+（可将你的效果图放入 assets 文件夹，直接展示）
 
 🎯 应用场景
 城市道路非机动车安全监管
@@ -94,6 +92,7 @@ GUI 界面：操作简单、支持播放 / 暂停 / 统计
 
 📄 License
 MIT License本项目仅供学术研究、毕业设计、学习使用
+
 🤝 致谢
 Ultralytics YOLOv8
 Roboflow 数据集
